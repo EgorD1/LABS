@@ -1,0 +1,6 @@
+def join_words(w1, w2):
+    print(f"{w1} {w2}")
+
+word1 = input()
+word2 = input()
+join_words(word1, word2)
