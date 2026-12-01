@@ -1,0 +1,4 @@
+sqrt_func = lambda x: x ** 0.5
+
+n = int(input())
+print(f"{sqrt_func(n):.2f}")
