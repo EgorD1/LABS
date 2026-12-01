@@ -1,0 +1,4 @@
+cube_func = lambda x: x ** 3
+
+n = int(input())
+print(cube_func(n))
