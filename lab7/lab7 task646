@@ -1,0 +1,11 @@
+def is_point_in_circle(x, y, xc, yc, r):
+    inside = (x - xc) ** 2 + (y - yc) ** 2 <= r ** 2
+    print(("NO", "YES")[inside])
+
+x = float(input())
+y = float(input())
+xc = float(input())
+yc = float(input())
+r = float(input())
+
+is_point_in_circle(x, y, xc, yc, r)
